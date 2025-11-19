@@ -1,0 +1,7 @@
+uvicorn
+pandas
+numpy
+enum
+pydantic
+fastapi
+pickle
