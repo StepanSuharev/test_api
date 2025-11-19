@@ -4,7 +4,7 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 import numpy as np
-from enum import Enum
+from enum import Enum, IntFlag, auto
 
 app = FastAPI()
 
@@ -91,4 +91,4 @@ def predict_model(input_data: PredictionInput):
     }
 
 if __name__ == '__main__':
-    uvicorn.run(app, host="127.0.0.1", port=5000)
+    uvicorn.run(app, host="0.0.0.0", port=5000)
