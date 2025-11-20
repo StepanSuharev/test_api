@@ -3,3 +3,5 @@ pandas
 numpy
 pydantic
 fastapi
+streamlit
+requests

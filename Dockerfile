@@ -1,6 +1,5 @@
 FROM python:3.9-slim
 
-# Обновляем и устанавливаем только необходимые пакеты
 RUN apt-get update && apt-get install -y \
     gcc \
     g++ \
@@ -9,11 +8,10 @@ RUN apt-get update && apt-get install -y \
 WORKDIR /app
 
 COPY requirements.txt .
-
-RUN pip install -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-EXPOSE 5000
+EXPOSE 5000 8501
 
-CMD ["python", "app_api.py"]
+CMD bash -c "python app_api.py & streamlit run app_streamline_api.py --server.port=8501 --server.address=0.0.0.0 --server.headless=true"
