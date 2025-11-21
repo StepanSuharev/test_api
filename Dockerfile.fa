@@ -12,6 +12,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-EXPOSE 5000 8501
+EXPOSE 5000
 
-CMD bash -c "python app_api.py & streamlit run app_streamline_api.py --server.port=8501 --server.address=0.0.0.0 --server.headless=true"
+CMD ["python", "app_api.py"]

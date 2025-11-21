@@ -31,14 +31,14 @@ class DeptEnum(str, Enum):
     HR = "hr"
     TECHNOLOGY = "technology"
     PURCHASING = "purchasing"
-    MARKETING = "Marketing"
-    SALES = "Sales"
+    MARKETING = "marketing"
+    SALES = "sales"
     
 
 class LevelEnum(str, Enum):
     JUNIOR = "junior"
     MIDDLE = "middle"
-    SENIOR = "sinior"
+    SENIOR = "sinior"   
 
 class WorkloadEnum(str, Enum):
     LOW = "low"

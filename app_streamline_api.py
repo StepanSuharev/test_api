@@ -18,7 +18,7 @@ st.sidebar.header("Employee Parameters")
 with st.sidebar.form("prediction_form"):
     dept = st.selectbox(
         "Department",
-        ["hr", "technology", "purchasing", "Marketing", "Sales"]
+        ["hr", "technology", "purchasing", "marketing", "sales"]
     )
     
     level = st.selectbox(
